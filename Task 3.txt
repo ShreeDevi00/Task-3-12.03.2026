@@ -1,0 +1,118 @@
+                                                TASK-3
+												
+1️.What are Semantic Tags in HTML?
+
+Semantic tags are HTML tags that clearly describe the meaning and structure of the content in a webpage.
+
+ They search engines, and developers what each part of the webpage represents.
+
+Examples of Semantic Tags :
+
+<header> – Top section of the page
+
+<nav> – Navigation menu
+
+<main> – Main content
+
+<section> – Section of content
+
+<article> – Independent content
+
+<footer> – Bottom section of the page
+
+*  Create HTML is using a header:
+
+<header>
+  <h1>My Website</h1>
+</header>
+ 
+ <header>
+
+2️.Why Semantic Tags are Important
+
+
+
+Example:
+
+<header> → website header
+
+<article> → main content
+
+<footer> → bottom info
+
+This helps the page rank better in search results.
+
+ 2. Accessibility
+
+Semantic tags help screen readers used by visually impaired users.
+
+Example:
+
+ "Navigation menu" when it reads <nav>.
+
+
+ 3. Better Code Structure
+
+Developers can understand the code quickly.
+
+3️.Semantic vs Non-Semantic Tags
+Semantic Tags	Non-Semantic Tags
+Have meaning	No meaning
+Describe content	Only used for layout
+Example: <header>, <footer>	Example: <div>, <span>
+
+
+ Example
+
+Non-Semantic
+
+<div>
+  <h1>My Website</h1>
+</div>
+
+Semantic
+
+<header>
+  <h1>My Website</h1>
+</header
+ Create a Webpage with Header and Footer:
+Example HTML Page
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First Website</title>
+</head>
+
+<body>
+
+<header>
+  <h1>My Website</h1>
+  <img src="logo.png" alt="Website Logo" width="100">
+</header>
+
+<main>
+  <h2>Welcome to My Website</h2>
+  <p>This is my first webpage using semantic tags.</p>
+</main>
+
+<footer>
+  <p>© 2026 My Website</p>
+  <p>Email: info@mywebsite.com</p>
+</footer>
+
+</body>
+</html>
+ Structure of the Page
+HEADER
+   Title
+   Logo
+
+MAIN CONTENT
+   Welcome Text
+
+FOOTER
+   Copyright
+   Contact info
+
+
+
